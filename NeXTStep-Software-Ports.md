@@ -108,3 +108,28 @@ This assumes that NeXTStep user and developer are installed with all available p
 26. [sh-utils](https://ftp.gnu.org/pub/old-gnu/sh-utils/) 1.16
     * configure --prefix=/storage2/opt
     * make install
+
+27. [libtool](https://ftp.gnu.org/pub/gnu/libtool/) 1.3.5
+    * configure --prefix=/storage2/opt
+    * make install
+
+28. [openssh](https://ftp.openbsd.org/pub/OpenBSD/OpenSSH/portable/) 3.4p1
+    * configure --prefix=/storage2/opt --with-zlib=/storage2/opt --sysconfdir=/etc/ssh --with-md5-passwords --with-privsep-path=/var/empty --with-privsep-user=sshd --with-ipv4-default --without-shadow
+    * make install
+
+29. [screen](https://ftp.gnu.org/pub/gnu/screen/) 3.7.6
+    * configure --prefix=/storage2/opt
+    * make install
+    * cp ./etc/etcscreenrc /storage2/opt/etc/screenrc
+    * cat ./terminfo/screencap >> /etc/termcap
+
+30. [gcc](https://ftp.gnu.org/pub/gnu/gcc/) 2.8.1
+    * configure --prefix=/storage2/opt --enable-languages='c,objc,c++,f77' --disable-shared --disable-threads --enable-cpp
+    * make CFLAGS='-O' LIBCFLAGS='-g -O2' LIBCXXFLAGS='-g -O2 -fno-implicit-templates' bootstrap
+    * make install
+
+31. [gettext](https://ftp.gnu.org/pub/old-gnu/gettext/) 0.10.37
+    * configure --prefix=/storage2/opt
+    * make install
+
+
