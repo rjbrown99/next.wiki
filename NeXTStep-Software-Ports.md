@@ -139,3 +139,25 @@ This assumes that NeXTStep user and developer are installed with all available p
     * make install
     * cd /storage2/opt/lib/gcc-lib/m68k-next-nextstep3/2.95.3
     * patch -p0 < /storage2/src/[gcc.2.95.3.specs.patch](https://github.com/rjbrown99/next/blob/master/gcc-2.95.3/gcc.2.95.3.m68k.specs.patch)
+
+33. [glib](https://ftp.gnome.org/pub/gnome/sources/glib/1.2/) 1.2.10
+    * bash ./configure --prefix=/storage2/opt
+    * make install
+
+34. [make](https://ftp.gnu.org/pub/gnu/make/) 3.80
+    * bash ./configure --prefix=/storage2/opt
+    * make install
+
+35. [sed](https://ftp.gnu.org/pub/gnu/sed/) 4.1
+    * bash ./configure --prefix=/storage2/opt
+    * make install
+
+36. [pkgconfig](https://pkg-config.freedesktop.org/releases/) 0.3.0
+    * bash ./configure --prefix=/storage2/opt
+    * make install
+
+37. [unzip](https://sourceforge.net/projects/infozip/files/UnZip%205.x%20and%20earlier/5.52/) 5.52
+    * cp unix/Makefile .
+    * vi Makefile (change prefix to /storage2/opt)
+    * make next3x
+
