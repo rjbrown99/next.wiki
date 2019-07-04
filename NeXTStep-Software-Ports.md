@@ -132,4 +132,10 @@ This assumes that NeXTStep user and developer are installed with all available p
     * configure --prefix=/storage2/opt
     * make install
 
-
+32. gcc 2.95.3 (with patch from this github repo)
+    * patch -p1 < ../[gcc-2.95.3.next.patch](https://github.com/rjbrown99/next/tree/master/gcc-2.95.3)
+    * configure --prefix=/storage2/opt --enable-languages='c,objc,c++,f77' --disable-shared --disable-threads --enable-cpp
+    * make CFLAGS='-O' LIBCFLAGS='-g -O2' LIBCXXFLAGS='-g -O2 -fno-implicit-templates' bootstrap
+    * make install
+    * cd /storage2/opt/lib/gcc-lib/m68k-next-nextstep3/2.95.3
+    * patch -p0 < /storage2/src/[gcc.2.95.3.specs.patch](https://github.com/rjbrown99/next/blob/master/gcc-2.95.3/gcc.2.95.3.m68k.specs.patch)
