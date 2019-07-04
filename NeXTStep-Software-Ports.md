@@ -7,19 +7,19 @@ This assumes that NeXTStep user and developer are installed with all available p
 1. Add /storage2/opt/bin to /.cshrc
 
 2. Compile uname from this repository.
-* Edit the Makefile to change DESTDIR to something, in my case /storage2/opt
-* make ; make install
-* Test that it works via uname -a
+   * Edit the Makefile to change DESTDIR to something, in my case /storage2/opt
+   * make ; make install
+   * Test that it works via uname -a
 
 3. [sed](https://ftp.gnu.org/gnu/sed/) (required for fileutils configure to work properly and not hang in a loop)
-* configure --prefix=/storage2/opt
-* make install
+   * configure --prefix=/storage2/opt
+   * make install
 
 4. [fileutils](https://ftp.gnu.org/old-gnu/fileutils/)
-* configure --prefix=/storage2/opt
-* make install
+   * configure --prefix=/storage2/opt
+   * make install
 
 5. [make](https://ftp.gnu.org/pub/gnu/make/)
-* configure --prefix=/storage2/opt
-* make install
+   * configure --prefix=/storage2/opt
+   * make install
 
