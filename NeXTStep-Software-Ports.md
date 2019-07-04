@@ -52,3 +52,31 @@ This assumes that NeXTStep user and developer are installed with all available p
     * configure --prefix=/storage2/opt
     * make install
 
+13. [termcap](https://ftp.gnu.org/pub/gnu/termcap/) 1.3.1
+    * configure --prefix=/storage2/opt
+    * make install
+
+14. [automake](https://ftp.gnu.org/pub/gnu/automake/) 1.4-p6
+    * configure --prefix=/storage2/opt
+    * make install
+
+15. [openssl](https://ftp.openssl.org/source/old/0.9.x/) 0.9.6m
+    * ./config --prefix=/storage2/opt –openssldir=/storage2/opt/openssl
+    * make install
+
+16. [patch](https://ftp.gnu.org/pub/gnu/patch/) 2.5.9
+    * configure --prefix=/storage2/opt
+    * make install
+
+17. [bash](https://ftp.gnu.org/pub/gnu/bash/) 2.05b (patched with all available)
+    * patch -p0 < ../bash205b-001 (run each time for 001 through 013)
+    * bash ./configure --prefix=/storage2/opt
+    * make install
+
+18. [libiconv](https://ftp.gnu.org/pub/old-gnu/libiconv/) 1.6.1
+    * configure --prefix=/storage2/opt
+    * make install
+
+19. [m4](https://ftp.gnu.org/pub/gnu/m4/) 1.4.4
+    * configure --prefix=/storage2/opt
+    * make install
