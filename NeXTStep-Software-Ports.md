@@ -11,36 +11,44 @@ This assumes that NeXTStep user and developer are installed with all available p
    * make ; make install
    * Test that it works via uname -a
 
-3. [sed](https://ftp.gnu.org/gnu/sed/) (required for fileutils configure to work properly and not hang in a loop)
+3. [sed](https://ftp.gnu.org/gnu/sed/) 3.02
    * configure --prefix=/storage2/opt
    * make install
 
-4. [fileutils](https://ftp.gnu.org/old-gnu/fileutils/)
+4. [fileutils](https://ftp.gnu.org/old-gnu/fileutils/) 3.16
    * configure --prefix=/storage2/opt
    * make install
 
-5. [make](https://ftp.gnu.org/pub/gnu/make/)
+5. [make](https://ftp.gnu.org/pub/gnu/make/) 3.76
    * configure --prefix=/storage2/opt
    * make install
 
-6. [m4](https://ftp.gnu.org/pub/gnu/m4/)
+6. [m4](https://ftp.gnu.org/pub/gnu/m4/) 1.4.1
    * configure --prefix=/storage2/opt
    * make install
 
-7. [perl](https://www.cpan.org/src/5.0/)
+7. [perl](https://www.cpan.org/src/5.0/) 5.005_04
    * ./Configure -Dprefix=’/storage2/opt’  (default answers)
    * make; make test
    * make install
 
-8. [textutils](http://ftp.auckland.ac.nz/gnu/textutils/)
+8. [textutils](http://ftp.auckland.ac.nz/gnu/textutils/) 1.22
    * ./configure --prefix=/storage2/opt
    * make install
 
-9. [bash](https://ftp.gnu.org/pub/gnu/bash/)
+9. [bash](https://ftp.gnu.org/pub/gnu/bash/) 2.03
    * ./configure --prefix=/storage2/opt
    * make install
 
-10. [grep](https://ftp.gnu.org/pub/gnu/grep/)
+10. [grep](https://ftp.gnu.org/pub/gnu/grep/) 2.3
     * ./configure --prefix=/storage2/opt
+    * make install
+
+11. [autoconf](https://ftp.gnu.org/pub/gnu/autoconf/) 2.53
+    * configure --prefix=/storage2/opt
+    * make install
+
+12. [gawk](https://ftp.gnu.org/pub/gnu/gawk/) 3.0.6
+    * configure --prefix=/storage2/opt
     * make install
 
