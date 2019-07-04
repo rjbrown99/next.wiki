@@ -80,3 +80,31 @@ This assumes that NeXTStep user and developer are installed with all available p
 19. [m4](https://ftp.gnu.org/pub/gnu/m4/) 1.4.4
     * configure --prefix=/storage2/opt
     * make install
+
+20. [zlib](https://zlib.net/fossils/) 1.2.8
+    * configure --prefix=/storage2/opt
+    * make install
+
+21. [bison](https://ftp.gnu.org/pub/gnu/bison/) 1.875
+    * ./configure --prefix=/storage2/opt
+    * make install
+
+22. [flex](http://ftp.auckland.ac.nz/gnu/non-gnu/flex/) 2.5.4a
+    * configure --prefix=/storage2/opt
+    * make install
+
+23. [findutils](https://ftp.gnu.org/pub/gnu/findutils/) 4.1 (not one of the dot releases)
+    * configure --prefix=/storage2/opt
+    * make install
+
+24. [wget](https://ftp.gnu.org/pub/old-gnu/wget/) 1.4.5
+    * configure --prefix=/storage2/opt
+    * make install
+
+25. [pcre](https://sourceforge.net/projects/pcre/files/pcre/3.4/) 3.4
+    * configure --build=next --prefix=/storage2/opt
+    * make install
+
+26. [sh-utils](https://ftp.gnu.org/pub/old-gnu/sh-utils/) 1.16
+    * configure --prefix=/storage2/opt
+    * make install
