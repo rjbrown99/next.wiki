@@ -1,6 +1,8 @@
 **Porting Software to NeXTStep**
 
-This is the order in which I compile, patch, and install software on a NeXTStep 3.3 installation. Since the OS has a maximum of a 2GB partition size (and I'm using a SCSI2SD for my drive), I have a series of 2GB partitions mounted as /storage1, /storage2, and so forth. In my case I install all compiled software to /storage2/opt as an installation path to avoid cluttering up the primary filesystem and running out of space.
+This is the order in which I compile, patch, and install software on a NeXTStep 3.3 installation. Since the OS has a maximum of a 2GB partition size (and I'm using a [SCSI2SD](http://www.codesrc.com/mediawiki/index.php/SCSI2SD) for my drive), I have a series of 2GB partitions mounted as /storage1, /storage2, and so forth. In my case I install all compiled software to /storage2/opt as an installation path to avoid cluttering up the primary filesystem and running out of space.
+
+This assumes that NeXTStep user and developer are installed with all available patches.
 
 1. Add /storage2/opt/bin to /.cshrc
 
@@ -9,6 +11,15 @@ This is the order in which I compile, patch, and install software on a NeXTStep 
 * make ; make install
 * Test that it works via uname -a
 
+3. [sed](https://ftp.gnu.org/gnu/sed/) (required for fileutils configure to work properly and not hang in a loop)
+* configure --prefix=/storage2/opt
+* make install
 
+4. [fileutils](https://ftp.gnu.org/old-gnu/fileutils/)
+* configure --prefix=/storage2/opt
+* make install
 
+5. [make](https://ftp.gnu.org/pub/gnu/make/)
+* configure --prefix=/storage2/opt
+* make install
 
