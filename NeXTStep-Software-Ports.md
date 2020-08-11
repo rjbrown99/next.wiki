@@ -40,6 +40,7 @@ This assumes that NeXTStep user and developer are installed with all available p
     * make install
 
 10. [perl](https://www.cpan.org/src/5.0/) 5.005_04
+    * <for OpenStep i386, edit hints/next_4.sh and uncomment the line starting with 'optimize', and add the line archs='i386'>
     * ./Configure -Dprefix=’/storage2/opt’  (default answers)
     * make; make test
     * make install
