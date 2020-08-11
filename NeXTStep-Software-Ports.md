@@ -40,9 +40,9 @@ This assumes that NeXTStep user and developer are installed with all available p
     * make install
 
 10. [perl](https://www.cpan.org/src/5.0/) 5.005_04
-   * ./Configure -Dprefix=’/storage2/opt’  (default answers)
-   * make; make test
-   * make install
+    * ./Configure -Dprefix=’/storage2/opt’  (default answers)
+    * make; make test
+    * make install
 
 11. [autoconf](https://ftp.gnu.org/pub/gnu/autoconf/) 2.53
     * configure --prefix=/storage2/opt
