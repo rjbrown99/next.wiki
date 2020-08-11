@@ -27,22 +27,22 @@ This assumes that NeXTStep user and developer are installed with all available p
    * configure --prefix=/storage2/opt
    * make install
 
-7. [perl](https://www.cpan.org/src/5.0/) 5.005_04
+7. [textutils](http://ftp.auckland.ac.nz/gnu/textutils/) 1.22
+   * ./configure --prefix=/storage2/opt
+   * make install
+
+8. [bash](https://ftp.gnu.org/pub/gnu/bash/) 2.03
+   * ./configure --prefix=/storage2/opt
+   * make install
+
+9. [grep](https://ftp.gnu.org/pub/gnu/grep/) 2.3
+    * ./configure --prefix=/storage2/opt
+    * make install
+
+10. [perl](https://www.cpan.org/src/5.0/) 5.005_04
    * ./Configure -Dprefix=’/storage2/opt’  (default answers)
    * make; make test
    * make install
-
-8. [textutils](http://ftp.auckland.ac.nz/gnu/textutils/) 1.22
-   * ./configure --prefix=/storage2/opt
-   * make install
-
-9. [bash](https://ftp.gnu.org/pub/gnu/bash/) 2.03
-   * ./configure --prefix=/storage2/opt
-   * make install
-
-10. [grep](https://ftp.gnu.org/pub/gnu/grep/) 2.3
-    * ./configure --prefix=/storage2/opt
-    * make install
 
 11. [autoconf](https://ftp.gnu.org/pub/gnu/autoconf/) 2.53
     * configure --prefix=/storage2/opt
